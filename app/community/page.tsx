@@ -1,6 +1,9 @@
 import Link from 'next/link'
 import { MapPin, Phone, Home, Dumbbell, Trees, Store, School, Users, Calendar, Award, Mountain, Bike, Coffee, Heart, Star, Building2 } from 'lucide-react'
 import type { Metadata } from 'next'
+import { buyerConsultationCalendlyUrl } from '@/lib/calendly-url'
+
+const BUILDERS_CHECKED_ON = 'December 1, 2026'
 
 export const metadata: Metadata = {
   alternates: { canonical: '/community' },
@@ -13,18 +16,27 @@ export default function CommunityPage() {
   const builders = [
     {
       name: 'Century Communities',
-      description: 'Offering versatile one- and two-story homes with up to six bedrooms. Customize your space with options like lofts, dens, and primary suites.',
+      status: 'Now selling',
+      description: 'Four Skyeview collections: Arroyo townhomes and Sierra, Mesa, and Terra single-family homes, with plans from the $370s.',
       icon: Building2,
+      href: '/century-communities',
+      linkLabel: 'Century buyer guide',
+    },
+    {
+      name: 'LGI Homes',
+      status: 'Now selling',
+      description: 'Topaz at Skye Canyon: gated townhomes with 3 to 4 bedrooms and 1,256 to 1,665 sq ft, from $399,900.',
+      icon: Home,
+      href: buyerConsultationCalendlyUrl('community-lgi-topaz'),
+      linkLabel: 'Ask Dr. Jan about Topaz',
     },
     {
       name: 'Toll Brothers',
-      description: 'Choose contemporary designs from Toll Brothers, with options for home offices and flexible floor plans.',
-      icon: Home,
-    },
-    {
-      name: 'Quick Move-In Homes',
-      description: 'For a swift move, explore our ready-to-occupy residences perfect for immediate transition.',
+      status: 'Sold out',
+      description: 'The Paloma Collection is sold out. Paloma homes now sell only as resales.',
       icon: Star,
+      href: '/paloma-collection',
+      linkLabel: 'Paloma resale guide',
     },
   ]
 
@@ -149,11 +161,11 @@ export default function CommunityPage() {
         <div className="section-container">
           <div className="flex flex-col md:flex-row items-center justify-center gap-6 text-center md:text-left">
             <div className="font-semibold">
-              🏡 <span className="text-yellow-300">Now Open!</span> Sierra at Skyeview
+              🏡 <span className="text-yellow-300">Now Selling:</span> Century&apos;s Skyeview and LGI&apos;s Topaz
             </div>
             <div className="hidden md:block text-blue-200">|</div>
             <div className="font-semibold">
-              ⭐ <span className="text-yellow-300">Final Opportunity!</span> Move-In Ready Homes at Eaglepointe
+              ⭐ <span className="text-yellow-300">Sold Out:</span> Toll Brothers&apos; Paloma Collection
             </div>
           </div>
         </div>
@@ -165,7 +177,7 @@ export default function CommunityPage() {
           <div className="text-center mb-12">
             <h2 className="text-5xl font-bold text-skye-navy mb-4">Find Your Perfect Home At Skye Canyon</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Partnered with top national builders, our community features a range of homes to fit your lifestyle
+              Where each Skye Canyon builder stands, checked {BUILDERS_CHECKED_ON}
             </p>
           </div>
 
@@ -176,17 +188,37 @@ export default function CommunityPage() {
                   <div className="bg-blue-50 text-skye-blue w-16 h-16 rounded-full flex items-center justify-center mb-6 group-hover:bg-skye-blue group-hover:text-white transition-colors">
                     <builder.icon className="h-8 w-8" />
                   </div>
+                  <p className="text-sm font-semibold uppercase tracking-wide text-skye-blue mb-1">{builder.status}</p>
                   <h3 className="text-2xl font-bold text-gray-900 mb-4">{builder.name}</h3>
-                  <p className="text-gray-600 leading-relaxed">{builder.description}</p>
+                  <p className="text-gray-600 leading-relaxed mb-6">{builder.description}</p>
+                  {builder.href.startsWith('/') ? (
+                    <Link href={builder.href} className="font-semibold text-skye-blue underline underline-offset-2">
+                      {builder.linkLabel}
+                    </Link>
+                  ) : (
+                    <a
+                      href={builder.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-semibold text-skye-blue underline underline-offset-2"
+                    >
+                      {builder.linkLabel}
+                    </a>
+                  )}
                 </div>
               </div>
             ))}
           </div>
 
           <div className="text-center mt-12">
-            <Link href="/paloma-collection" className="btn-primary text-lg">
-              View All Homes
-            </Link>
+            <a
+              href={buyerConsultationCalendlyUrl('community-builders')}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-primary text-lg"
+            >
+              Compare Builders With Dr. Jan Duffy
+            </a>
           </div>
         </div>
       </section>
@@ -413,7 +445,7 @@ export default function CommunityPage() {
       <section className="py-6 bg-gray-100">
         <div className="section-container">
           <p className="text-sm text-gray-600 text-center">
-            © 2025 Skye Canyon. All rights reserved. Plans, specifications and ideas are all subject to change without notice.
+            Builder plans, prices, and availability change without notice. Builder details checked {BUILDERS_CHECKED_ON}.
           </p>
         </div>
       </section>
