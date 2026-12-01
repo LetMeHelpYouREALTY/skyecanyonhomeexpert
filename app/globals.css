@@ -32,4 +32,37 @@
   .heading-gradient {
     @apply bg-gradient-to-r from-skye-navy to-skye-blue bg-clip-text text-transparent;
   }
+
+  /* FAQ accordion: answers remain in HTML; open state gets a short fade-up */
+  .faq-panel {
+    @apply transition-shadow duration-300 ease-out;
+  }
+
+  .faq-panel[open] > .faq-answer {
+    animation: faq-answer-in 0.35s ease-out both;
+  }
+}
+
+@keyframes faq-answer-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up,
+  .animate-fade-up-delay,
+  .animate-fade-up-delay-2,
+  .animate-fade-in {
+    animation: none !important;
+  }
+
+  .faq-panel[open] > .faq-answer {
+    animation: none !important;
+  }
 }

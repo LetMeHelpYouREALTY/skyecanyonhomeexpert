@@ -95,19 +95,19 @@ export default function HomePage() {
         
         <div className="section-container relative z-10">
           <div className="max-w-4xl mx-auto text-center">
-            <div className="flex justify-center mb-6">
+            <div className="flex justify-center mb-6 animate-fade-in">
               <MapPin className="h-16 w-16 text-skye-gold" />
             </div>
-            <h1 className="text-5xl md:text-6xl font-bold mb-6">
+            <h1 className="text-5xl md:text-6xl font-bold mb-6 animate-fade-up">
               Welcome to <span className="text-skye-gold">Skye Canyon</span> Living
             </h1>
-            <p className="text-xl md:text-2xl mb-8 text-blue-100">
+            <p className="text-xl md:text-2xl mb-8 text-blue-100 animate-fade-up-delay">
               Your Complete Homeowner Resource Hub for Living in Skye Canyon, Nevada
             </p>
-            <p className="text-lg mb-6 text-blue-200">
+            <p className="text-lg mb-6 text-blue-200 animate-fade-up-delay">
               Everything current residents need: HOA guides, community events, trusted contractors, local amenities, and more.
             </p>
-            <p className="text-base mb-10 text-blue-100">
+            <p className="text-base mb-10 text-blue-100 animate-fade-up-delay-2">
               Community guide by{' '}
               <a
                 href="https://skyecanyonrealtor.com"
@@ -116,7 +116,7 @@ export default function HomePage() {
                 Dr. Jan Duffy, REALTOR
               </a>
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-up-delay-2">
               <a href="tel:702-500-1955" className="bg-skye-gold text-skye-navy font-bold py-4 px-8 rounded-lg hover:bg-yellow-300 transition-all duration-200 shadow-xl hover:shadow-2xl text-lg">
                 Join Homeowner Network: 702-500-1955
               </a>
@@ -124,7 +124,7 @@ export default function HomePage() {
                 View Events Calendar
               </Link>
             </div>
-            <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center items-center text-sm md:text-base">
+            <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center items-center text-sm md:text-base animate-fade-in">
               <a
                 href={buyerConsultationCalendlyUrl('homepage-buyer-consult')}
                 className="text-blue-100 underline underline-offset-2 hover:text-white"
@@ -285,20 +285,20 @@ export default function HomePage() {
               <details
                 key={item.question}
                 open={index === 0}
-                className="group rounded-lg border border-gray-200 bg-gray-50 open:bg-white open:shadow-sm"
+                className="faq-panel group rounded-lg border border-gray-200 bg-gray-50 open:bg-white open:shadow-md"
               >
                 <summary className="cursor-pointer list-none px-5 py-4 text-xl font-semibold text-gray-900 marker:content-none [&::-webkit-details-marker]:hidden flex items-center justify-between gap-4">
                   <span>{item.question}</span>
                   <span
-                    className="shrink-0 text-skye-blue text-2xl leading-none transition-transform group-open:rotate-45"
+                    className="shrink-0 text-skye-blue text-2xl leading-none transition-transform duration-300 group-open:rotate-45"
                     aria-hidden="true"
                   >
                     +
                   </span>
                 </summary>
-                <p className="border-t border-gray-100 px-5 py-4 text-gray-700 leading-relaxed">
-                  {item.answer}
-                </p>
+                <div className="faq-answer border-t border-gray-100 px-5 py-4">
+                  <p className="text-gray-700 leading-relaxed">{item.answer}</p>
+                </div>
               </details>
             ))}
           </div>
