@@ -23,10 +23,25 @@ export default function HOAGuidePage() {
     { rule: 'Pets', detail: 'Allowed with restrictions on number and breed; must be leashed in common areas' },
   ]
 
-  const contacts = [
-    { title: 'HOA Management Company', name: 'FirstService Residential', phone: '702-435-7414', email: 'skyecanyon@fsresidential.com' },
+  const contacts: Array<{
+    title: string
+    name?: string
+    phone?: string
+    email?: string
+    detail?: string
+  }> = [
+    {
+      title: 'Master Association Management',
+      name: 'Olympia Management Services',
+      detail:
+        'Manages the Skye Canyon Community Association (confirm current contacts on skyecanyon.com/contact)',
+    },
     { title: 'Architectural Committee', detail: 'Submit requests via HOA management portal or email' },
-    { title: 'Security', phone: '702-XXX-XXXX', detail: 'Non-emergency community security' },
+    {
+      title: 'Sub-associations',
+      detail:
+        'Some villages use separate managers (for example FirstService Residential for Alpine Crossing and Whisper Peak). Confirm your village on the Skye Canyon sub-association list.',
+    },
   ]
 
   return (

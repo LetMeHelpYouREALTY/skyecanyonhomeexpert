@@ -225,7 +225,7 @@ export default function HVACPage() {
             <div className="mt-8 bg-red-100 border-2 border-red-600 rounded-xl p-6 text-center">
               <h3 className="text-xl font-bold text-red-900 mb-3">During Las Vegas Summer Heat</h3>
               <p className="text-red-800 mb-4">
-                A broken AC in 110°F+ weather is a health emergency, especially for children, elderly, and pets. Don't delay—call for service immediately.
+                A broken AC in 110°F+ weather is a health emergency. Don't delay—call for service immediately.
               </p>
               <p className="text-red-900 font-bold">Most HVAC companies offer 24/7 emergency service</p>
             </div>

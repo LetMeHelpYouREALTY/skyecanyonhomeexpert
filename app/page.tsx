@@ -135,7 +135,7 @@ export default function HomePage() {
               </a>
               <span className="hidden sm:inline text-blue-300" aria-hidden="true">·</span>
               <a
-                href="https://www.skyecanyonhomesforsale.com"
+                href="https://skyecanyonrealtor.com/home-valuation"
                 className="text-blue-100 underline underline-offset-2 hover:text-white"
                 rel="noopener noreferrer"
                 target="_blank"

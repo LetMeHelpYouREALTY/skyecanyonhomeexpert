@@ -274,7 +274,7 @@ export default function ResidentResourcesPage() {
         <div className="section-container text-center">
           <h2 className="text-3xl font-bold mb-4">Join the Skye Canyon Homeowner Network</h2>
           <p className="text-xl mb-8 text-blue-100 max-w-2xl mx-auto">
-            Get exclusive access to local recommendations, community updates, and resident-only resources.
+            Get free access to local recommendations, community updates, and resident resources.
           </p>
           <a href="tel:702-500-1955" className="btn-primary bg-skye-gold text-skye-navy hover:bg-yellow-300">
             Call: 702-500-1955

@@ -69,7 +69,7 @@ export default function AmenitiesPage() {
         'Dedicated bike lanes',
         'Scenic desert views',
         'Mountain vistas',
-        'Well-lit paths for safety',
+        'Well-lit paths for evening walks',
         'Trail markers and maps',
         'Connect to community destinations',
       ],

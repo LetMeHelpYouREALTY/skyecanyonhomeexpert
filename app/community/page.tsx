@@ -13,12 +13,12 @@ export default function CommunityPage() {
   const builders = [
     {
       name: 'Century Communities',
-      description: 'Offering versatile one- and two-story homes with up to six bedrooms. Customize your space with options like lofts, dens, and luxurious suites.',
+      description: 'Offering versatile one- and two-story homes with up to six bedrooms. Customize your space with options like lofts, dens, and primary suites.',
       icon: Building2,
     },
     {
       name: 'Toll Brothers',
-      description: 'Craft luxurious living with contemporary designs from Toll Brothers, ideal for home offices and flexible floor plans.',
+      description: 'Choose contemporary designs from Toll Brothers, with options for home offices and flexible floor plans.',
       icon: Home,
     },
     {
@@ -90,7 +90,7 @@ export default function CommunityPage() {
     },
     {
       title: 'Quality Education',
-      description: 'Choose from excellent public and private schools nearby, providing a top-tier education for children of all ages.',
+      description: 'Use the Clark County School District zoning search for the specific address you are considering; school names and boundaries can change.',
       icon: School,
     },
     {
@@ -105,7 +105,7 @@ export default function CommunityPage() {
     },
     {
       title: 'Exclusive Partnerships',
-      description: 'Enjoy exclusive benefits as a Skye Canyon resident with the Skye Pass, granting preferred access and discounts at select partner destinations.',
+      description: 'Skye Canyon residents can use the Skye Pass for preferred access and discounts at select partner destinations.',
       icon: Award,
     },
   ]
@@ -197,7 +197,7 @@ export default function CommunityPage() {
           <div className="text-center mb-12">
             <h2 className="text-5xl font-bold text-skye-navy mb-4">Explore Skye Canyon's Signature Amenities</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Skye Canyon offers a wealth of exclusive amenities tailored to enhance your lifestyle
+              Skye Canyon offers community amenities that support outdoor recreation and daily living
             </p>
           </div>
 
