@@ -189,8 +189,8 @@ export default function CenturyCommunitiesRequestForm() {
       </button>
 
       <p className="text-xs text-gray-600 text-center">
-        By submitting this form, you agree to be contacted by Century Communities. Standard message
-        rates apply. You can opt out at any time.
+        By submitting this form, you agree to be contacted by Dr. Jan Duffy, REALTOR®, by phone, text, or
+        email about Skye Canyon homes. Message and data rates may apply. You can opt out at any time.
       </p>
     </form>
   )
