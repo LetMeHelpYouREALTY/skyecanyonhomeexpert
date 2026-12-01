@@ -1,5 +1,6 @@
 import { Phone, Mail, MapPin, Facebook, Users } from 'lucide-react'
 import Link from 'next/link'
+import { AGENT } from '@/lib/site'
 
 export default function Footer() {
   const quickLinks = [
@@ -29,6 +30,8 @@ export default function Footer() {
             <p className="text-gray-300 mb-4">
               Your trusted resource hub for everything about living in Skye Canyon, Nevada.
             </p>
+            <p className="font-semibold">{AGENT.name}, REALTOR®</p>
+            <p className="text-gray-400 text-sm mb-4">{AGENT.brokerage}</p>
             <div className="space-y-2">
               <a href="tel:702-500-1955" className="flex items-center space-x-2 text-skye-gold hover:text-yellow-300">
                 <Phone className="h-4 w-4" />
@@ -83,7 +86,9 @@ export default function Footer() {
 
         <div className="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
           <p>&copy; {new Date().getFullYear()} Skye Canyon Living. A community lifestyle resource for Skye Canyon homeowners.</p>
-          <p className="mt-2 text-sm">Berkshire Hathaway HomeServices Nevada Properties since September 2008 · License S.0197614.LLC</p>
+          <p className="mt-2 text-sm">
+            {AGENT.name}, REALTOR® · {AGENT.brokerage} since September 2008 · License {AGENT.license}
+          </p>
         </div>
       </div>
     </footer>
