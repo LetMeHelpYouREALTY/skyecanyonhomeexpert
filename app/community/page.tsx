@@ -104,7 +104,7 @@ export default function CommunityPage() {
       icon: Calendar,
     },
     {
-      title: 'Exclusive Partnerships',
+      title: 'Skye Pass partnerships',
       description: 'Skye Canyon residents can use the Skye Pass for preferred access and discounts at select partner destinations.',
       icon: Award,
     },
@@ -321,7 +321,7 @@ export default function CommunityPage() {
               <Award className="h-12 w-12 mx-auto mb-4" />
               <h3 className="text-3xl font-bold mb-4">The Skye Pass</h3>
               <p className="text-xl text-blue-100 mb-6">
-                Exclusive benefits for Skye Canyon residents with preferred access and discounts at select partner destinations throughout Las Vegas.
+                Resident benefits for Skye Canyon homeowners with preferred access and discounts at select partner destinations throughout Las Vegas.
               </p>
               <Link href="/community/amenities" className="btn-primary bg-white text-blue-600 hover:bg-gray-100">
                 Explore Community Amenities
