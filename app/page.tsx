@@ -131,7 +131,7 @@ export default function HomePage() {
                 rel="noopener noreferrer"
                 target="_blank"
               >
-                Schedule a buyer consultation with Dr. Jan Duffy
+                Book a private buyer consultation with Dr. Jan Duffy
               </a>
               <span className="hidden sm:inline text-blue-300" aria-hidden="true">·</span>
               <a
@@ -140,7 +140,7 @@ export default function HomePage() {
                 rel="noopener noreferrer"
                 target="_blank"
               >
-                Curious what your Skye Canyon home is worth?
+                Get a private Skye Canyon home valuation
               </a>
             </div>
           </div>
@@ -154,7 +154,7 @@ export default function HomePage() {
           <SkyeAtAGlanceIntro />
           <p className="mt-6">
             <Link href="/resident-resources" className="text-skye-blue font-semibold hover:underline">
-              See parks, Skye Center, HOA contacts, and more on Resident Resources →
+              Explore parks, Skye Center, HOA contacts, and resident resources →
             </Link>
           </p>
         </div>
@@ -274,17 +274,27 @@ export default function HomePage() {
       {/* Home FAQ (matches FAQPage JSON-LD) */}
       <section className="py-16 bg-white border-t border-gray-100" aria-labelledby="home-faq-heading">
         <div className="section-container max-w-4xl">
-          <h2 id="home-faq-heading" className="text-4xl font-bold text-skye-navy mb-8 text-center">
-            Skye Canyon homeowner FAQ
+          <h2 id="home-faq-heading" className="text-4xl font-bold text-skye-navy mb-3 text-center">
+            Living in Skye Canyon — FAQ
           </h2>
+          <p className="text-center text-lg text-gray-600 mb-8 max-w-2xl mx-auto">
+            Straight answers for homeowners and residents. Tap a question to expand.
+          </p>
           <div className="space-y-4">
-            {homeFaqs.map((item) => (
+            {homeFaqs.map((item, index) => (
               <details
                 key={item.question}
+                open={index === 0}
                 className="group rounded-lg border border-gray-200 bg-gray-50 open:bg-white open:shadow-sm"
               >
-                <summary className="cursor-pointer list-none px-5 py-4 text-xl font-semibold text-gray-900 marker:content-none [&::-webkit-details-marker]:hidden">
-                  {item.question}
+                <summary className="cursor-pointer list-none px-5 py-4 text-xl font-semibold text-gray-900 marker:content-none [&::-webkit-details-marker]:hidden flex items-center justify-between gap-4">
+                  <span>{item.question}</span>
+                  <span
+                    className="shrink-0 text-skye-blue text-2xl leading-none transition-transform group-open:rotate-45"
+                    aria-hidden="true"
+                  >
+                    +
+                  </span>
                 </summary>
                 <p className="border-t border-gray-100 px-5 py-4 text-gray-700 leading-relaxed">
                   {item.answer}
@@ -292,6 +302,13 @@ export default function HomePage() {
               </details>
             ))}
           </div>
+          <p className="mt-8 text-center text-gray-600">
+            Still have a question about living here?{' '}
+            <a href="tel:702-500-1955" className="text-skye-blue font-semibold hover:underline">
+              Call Dr. Jan Duffy at 702-500-1955
+            </a>
+            .
+          </p>
         </div>
       </section>
 

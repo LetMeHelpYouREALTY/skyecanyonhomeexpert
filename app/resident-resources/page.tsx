@@ -230,8 +230,8 @@ export default function ResidentResourcesPage() {
         <div className="section-container max-w-3xl text-center">
           <h2 className="text-3xl font-bold text-skye-navy mb-4">Buying or selling in Skye Canyon?</h2>
           <p className="text-lg text-gray-700 mb-8 leading-relaxed">
-            This site is a homeowner and community guide. For MLS listings, agent representation, and
-            listing consultations, use the resources below.
+            This hub is for living in the community day to day. For private representation, current
+            listings, and listing strategy with Dr. Jan Duffy, start with the links below.
           </p>
           <ul className="flex flex-col sm:flex-row flex-wrap justify-center gap-4 text-left sm:text-center">
             <li>
@@ -241,7 +241,7 @@ export default function ResidentResourcesPage() {
                 rel="noopener noreferrer"
                 target="_blank"
               >
-                Skye Canyon homes for sale
+                Browse Skye Canyon homes for sale
               </a>
             </li>
             <li>
@@ -251,7 +251,7 @@ export default function ResidentResourcesPage() {
                 rel="noopener noreferrer"
                 target="_blank"
               >
-                Skye Canyon REALTOR®
+                Work with Dr. Jan Duffy, REALTOR®
               </a>
             </li>
             <li>
@@ -261,7 +261,7 @@ export default function ResidentResourcesPage() {
                 rel="noopener noreferrer"
                 target="_blank"
               >
-                Schedule a listing consultation
+                Book a private listing consultation
                 <span className="sr-only"> (opens Calendly in a new tab)</span>
               </a>
             </li>
